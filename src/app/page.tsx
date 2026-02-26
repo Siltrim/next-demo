@@ -8,7 +8,7 @@ const links = [
   { href: '/client', title: 'Client + API', desc: 'Клиент дергает API route' },
   { href: '/posts', title: 'Dynamic routing', desc: 'Динамическая маршрутизация' },
   { href: '/private', title: 'Private', desc: 'Protected route (middleware auth)' },
-  { href: '/db-demo', title: 'DB Demo', desc: 'Prisma + SQLite (Server Component)' },
+  // { href: '/db-demo', title: 'DB Demo', desc: 'Prisma + SQLite (Server Component)' },
   { href: '/responsive', title: 'Responsive', desc: 'Server+Client adaptive rendering' },
   { href: '/images', title: 'Image', desc: 'image optimizer' },
   { href: '/client-cache', title: 'Client-cache', desc: 'swr' },
